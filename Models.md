@@ -1,4 +1,4 @@
-Models can be configured by specifing following fields: 
+Model can be configured by specifing following fields: 
 
 name | type | description | required
 --- | --- | --- | ---
