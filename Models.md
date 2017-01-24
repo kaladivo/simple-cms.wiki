@@ -9,7 +9,7 @@ fields | object | fields of this model (detailed description below) | yes
 Fields should have the following structure:
 
 ```
-{
+var model = {
 ...
   fields: {
     title: {...},
