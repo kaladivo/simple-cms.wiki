@@ -26,6 +26,8 @@ The key in the object is the name of the field in the database. The value should
 
 name | type | description | required
 --- | --- | --- | ---
-placeholder | string | will be displayed in the field input when empty | no
 type | string | types of the field. Types specified here (TODO) | yes
-validation | object | validation object validation described below.
+label | string | will be displayed in a label | no
+placeholder | string | will be displayed in the field input when empty | no
+validation | object | validation object validation described below. | no
+default | object or string | default value of this input | no 
