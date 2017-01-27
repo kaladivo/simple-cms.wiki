@@ -22,7 +22,7 @@ var model = {
 
 The key in the object is the name of the field in the database. The value should be object with the field configuration (specified below).
 
-**Field configuration:**
+####Field configuration:
 
 name | type | description | required
 --- | --- | --- | ---
