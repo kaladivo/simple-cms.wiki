@@ -21,3 +21,4 @@ Those settings can be specified:
  sections | object (map) | Sections map (see [sections](https://github.com/kaladivo/simple-cms/wiki/Sections)) | yes
  lang | string | language code to be used. | no (default `en`)
  localesDir | string | For custom translations specify path to the locales directory. See all strings in [locales](https://github.com/kaladivo/simple-cms/tree/master/locales) folder | no
+ emailAddress | string | email address to send emails from. Should contain the site's domain | yes
